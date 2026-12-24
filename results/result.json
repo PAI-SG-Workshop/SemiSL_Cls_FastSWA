@@ -1,0 +1,17 @@
+{
+ "name": "semib_fast_swa",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8928,
+ "chance": 0.8873,
+ "first10_loss": 0.77043,
+ "last10_loss": 0.0067,
+ "gpu_h": 0.039,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-24 16:00",
+ "notes": "fast-SWA (Athiwaratkun et al. 2019): Pi-model consistency (two weak views, MSE, ramp-up to 10); in the last 30 % a cyclic learning rate and weight averaging every 50 steps; BN statistics recomputed for the averaged model; evaluated = averaged model; 24 averaged snapshots; 4000 steps; seed 777"
+}
